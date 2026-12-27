@@ -8,7 +8,7 @@ fastapi>=0.168.2
 uvicorn>=0.58.0
 
 # Perkakas Pengendali & Kawalan aria2c Python
-aria2p>=0.12.3
+aria2p>=0.13.0
 
 # Pustaka Sandaran Web Scraping & Resolusi Selamat
 curl-cffi>=0.17.1
