@@ -1,7 +1,7 @@
 {
   "status": "ACTIVE",
-  "heartbeat_count": 2,
-  "last_ping_myt": "2026-12-16T16:53:33.903493+08:00",
+  "heartbeat_count": 3,
+  "last_ping_myt": "2027-01-02T08:29:33.671517+08:00",
   "repo": "braderdin/stremio-private-debrid",
   "note": "Auto-heartbeat untuk mengelakkan sekatan 60 hari tidak aktif GitHub Actions."
 }
